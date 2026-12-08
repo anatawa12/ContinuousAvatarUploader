@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog].
 
 ## [Unreleased]
 ### Added
-- `Group from Selection (Reverse)` to create a group from selected avatars in reverse order
+- `Group from Selection (Reverse)` to create a group from selected avatars in reverse order [`#172`](https://github.com/anatawa12/ContinuousAvatarUploader/pull/172)
 
 ### Changed
 
