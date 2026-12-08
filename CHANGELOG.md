@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog].
 
 ## [Unreleased]
 ### Added
+- `Group from Selection (Reverse)` to create a group from selected avatars in reverse order
 
 ### Changed
 
